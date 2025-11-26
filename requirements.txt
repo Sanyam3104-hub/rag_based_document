@@ -1,0 +1,11 @@
+groq
+sentence-transformers
+faiss-cpu
+numpy
+pdfplumber
+fastapi
+uvicorn
+streamlit
+python-dotenv
+requests
+pydantic
